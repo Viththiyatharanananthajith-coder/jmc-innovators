@@ -102,22 +102,6 @@ External contributions are not currently accepted.
 
 ---
 
-## Repository Structure
-
-```
-/
-├── docs/
-├── src/
-├── public/
-├── assets/
-├── components/
-├── services/
-├── README.md
-└── LICENSE
-```
-
----
-
 ## Design Principles
 
 - Student-first
